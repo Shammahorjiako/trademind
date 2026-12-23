@@ -537,7 +537,7 @@ body.nolive #prEm,body.nolive #prRs,body.nolive .pr-cta .cs-ck{display:none!impo
 <header><button id="hb" aria-label="Open menu"><span></span><span></span><span></span></button><div class="logo"><b>Trade<i>Mind</i></b><small>Analyze Smarter. Trade With Data.</small></div><span id="sec" class="badge b-up">Crypto</span><input id="q" list="al" placeholder="Search coin or pair…" readonly inputmode="none"><div class="hc"><select id="mk"></select> <select id="ex"></select> <datalist id="al"></datalist> <button class="tm-settings" id="tmSettings" aria-label="Settings" title="Settings" aria-expanded="false" aria-controls="tmPg"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><defs><linearGradient id="tmGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3b8"/><stop offset=".45" stop-color="#ffc233"/><stop offset="1" stop-color="#b8740a"/></linearGradient><linearGradient id="tmRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc2b8"/><stop offset=".45" stop-color="#ff4d5e"/><stop offset="1" stop-color="#8f1226"/></linearGradient></defs><g class="tm-cs"><g class="tm-c"><line class="tm-wick" x1="4.6" y1="13" x2="4.6" y2="21"/><rect class="tm-body" x="3" y="15" width="3.2" height="5" rx="1"/><rect class="tm-shine" x="3.6" y="15.6" width=".8" height="3.2" rx=".4"/></g><g class="tm-c"><line class="tm-wick tm-wick-r" x1="9.5" y1="11.5" x2="9.5" y2="20.5"/><rect class="tm-body tm-body-r" x="7.9" y="13.5" width="3.2" height="5" rx="1"/><rect class="tm-shine" x="8.5" y="14.1" width=".8" height="3.2" rx=".4"/></g><g class="tm-c"><line class="tm-wick" x1="14.4" y1="5" x2="14.4" y2="16"/><rect class="tm-body" x="12.8" y="7.5" width="3.2" height="6" rx="1"/><rect class="tm-shine" x="13.4" y="8.1" width=".8" height="4" rx=".4"/></g><g class="tm-c"><line class="tm-wick" x1="19.3" y1="2" x2="19.3" y2="12"/><rect class="tm-body" x="17.7" y="3.8" width="3.2" height="6" rx="1"/><rect class="tm-shine" x="18.3" y="4.4" width=".8" height="4" rx=".4"/></g><polyline class="tm-trend" points="4.6,15 9.5,17.5 14.4,8 19.3,3.4"/><path class="tm-arrow" d="M16.6 3.2 L19.5 3.2 L19.5 6.1"/></g><line class="tm-x" x1="6" y1="6" x2="18" y2="18"/><line class="tm-x" x1="18" y1="6" x2="6" y2="18"/></svg><span class="tm-burst"></span><span class="tm-gear" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5.3" stroke="#ffd76a" stroke-width="2.4" stroke-dasharray="1.75 1.58"/><circle cx="8" cy="8" r="4.1" fill="#ffc233" stroke="#fff0b0" stroke-width=".6"/><circle cx="8" cy="8" r="1.6" fill="#0a1017"/></svg></span></button></div></header>
 <div id="rbn" class="rbn info" style="display:none"><span></span><button id="rbx" aria-label="Dismiss notice">✕</button></div>
 <div class="demo" id="dm">DEMO DATA — NOT LIVE MARKET DATA</div>
-<nav id="nav"><button data-v="dash" class="on">Dashboard</button><button data-v="chx">Charts</button><button data-v="ai">AI Analysis</button><button data-v="bot">🤖 Trade Bot</button><button data-v="scr">Screener</button><button data-v="fxa">Forex Analysis</button><button data-v="fxt">Calculators</button><button data-v="skt">Stock Tools</button><button data-v="ixt">Index Tools</button><button data-v="wl">Watchlist</button><button data-v="rc">Risk Calculator</button><button data-v="cal">Calendar</button><button data-v="bt">Backtest</button><button id="mo">More ▾</button></nav><nav id="nav2" style="display:none"><button data-v="set" style="display:none">Settings</button><button data-v="hist">Signal History</button><button data-v="alr">Alerts</button><button data-v="jrn">Journal</button></nav>
+<nav id="nav"><button data-v="dash" class="on">Dashboard</button><button data-v="scan">Scan</button><button data-v="chx">Charts</button><button data-v="ai">AI Analysis</button><button data-v="bot">🤖 Trade Bot</button><button data-v="scr">Screener</button><button data-v="fxa">Forex Analysis</button><button data-v="fxt">Calculators</button><button data-v="skt">Stock Tools</button><button data-v="ixt">Index Tools</button><button data-v="wl">Watchlist</button><button data-v="rc">Risk Calculator</button><button data-v="cal">Calendar</button><button data-v="bt">Backtest</button><button id="mo">More ▾</button></nav><nav id="nav2" style="display:none"><button data-v="set" style="display:none">Settings</button><button data-v="hist">Signal History</button><button data-v="alr">Alerts</button><button data-v="jrn">Journal</button></nav>
 <div class="disc topd">⚠ Analysis only, not financial advice. Trading carries a high risk of loss. <a data-l="risk">Read more</a></div>
 <main>
 <section id="v-dash" class="view on"><div class="grid">
@@ -558,6 +558,7 @@ body.nolive #prEm,body.nolive #prRs,body.nolive .pr-cta .cs-ck{display:none!impo
 <div class="pn" id="p5"><div id="mtf"></div></div>
 <div class="pn" id="p6"><div id="drv"></div></div></div>
 </div></section>
+<section id="v-scan" class="view"><div class="card"><h3 id="snT">Market scan</h3><p class="mu" id="snI"></p><div class="acts"><select id="snTf" aria-label="Timeframe" style="width:auto"></select><button id="snGo" class="on">Analyze</button></div><p class="mu" id="snS" role="status"></p><div id="snR"></div><p class="note">Rule-based analysis of past prices, not financial advice. A signal can be wrong. Check the live price and decide your own risk.</p></div></section>
 <section id="v-chx" class="view"><div class="card" style="margin-bottom:10px"><div class="tbs"><span class="mu" style="align-self:center">Layout</span><button data-l="1" class="on">1</button><button data-l="2">2</button><button data-l="4">4</button><span class="mu" style="align-self:center;margin-left:10px">Sync</span><label class="sl"><input type="checkbox" data-s="sym" checked>Symbol</label><label class="sl"><input type="checkbox" data-s="tf">Timeframe</label><label class="sl"><input type="checkbox" data-s="ch" checked>Crosshair</label><label class="sl"><input type="checkbox" data-s="rng">Range</label></div><div class="tbs" id="cxq"><span class="mu" style="align-self:center">Coins</span><button data-p="BTC/USDT">₿ BTC</button><button data-p="ETH/USDT">Ξ ETH</button><button data-p="SOL/USDT">SOL</button><button data-p="BNB/USDT">BNB</button><button data-p="XRP/USDT">XRP</button><button data-p="DOGE/USDT">DOGE</button><button data-p="ADA/USDT">ADA</button></div><div class="tbs" id="fxcq" style="margin-top:8px"><span class="mu" style="align-self:center">Pairs</span><button data-p="EUR/USD">EUR/USD</button><button data-p="GBP/USD">GBP/USD</button><button data-p="USD/JPY">USD/JPY</button><button data-p="USD/CHF">USD/CHF</button><button data-p="AUD/USD">AUD/USD</button><button data-p="USD/CAD">USD/CAD</button><button data-p="NZD/USD">NZD/USD</button><button data-p="GBP/JPY">GBP/JPY</button><button data-p="XAU/USD">XAU/USD</button></div><div class="note" id="cxn" style="margin-top:4px"></div></div><div id="cg"></div></section>
 <div id="ip" style="display:none"><div class="ipb"><div class="iph"><b>Indicators</b><span id="ipt" class="mu"></span><button id="ipx">✕ Close</button></div><input id="ips" placeholder="Search indicators…" style="width:100%;margin-bottom:8px"><div id="ipl"></div></div></div>
 <section id="v-ai" class="view"><div class="card"><h3>AI confluence &amp; multi-timeframe analysis</h3>
@@ -873,7 +874,7 @@ async function aiRun(){const a=$$a($('#aic').value);if(!a||!a.l)return toast('Pi
  <div class="sec"><div class="sh">Risk factors</div><ul class="rk">${risks.map(r=>`<li>${r}</li>`).join('')}</ul></div>`}
 
 const LKX={Forex:['Forex Factory calendar','https://www.forexfactory.com/calendar','Forex Factory weekly feed'],Crypto:['CoinMarketCal crypto events','https://coinmarketcal.com/en/','FairEconomy weekly macro feed'],Stocks:['earnings calendar (Yahoo Finance)','https://finance.yahoo.com/calendar/earnings','FairEconomy weekly macro feed'],Indices:['economic calendar (Trading Economics)','https://tradingeconomics.com/calendar','FairEconomy weekly macro feed']};function lkx(a){return LKX[a&&a.m]||LKX.Forex}
-const MT={Crypto:['dash','chx','ai','scr','wl','rc','cal','bt','hist','alr','jrn'],Forex:['dash','chx','fxa','fxt','wl','rc','cal','bt','hist','alr','jrn'],Stocks:['dash','skt','wl','rc','cal','bt','hist','alr','jrn'],Indices:['dash','ixt','wl','rc','cal','bt','hist','alr','jrn']},MD={Crypto:'Digital assets · Live exchange data',Forex:'Major · Minor · Exotic pairs',Stocks:'Equities & ETFs',Indices:'Global benchmarks'};
+const MT={Crypto:['dash','scan','chx','ai','scr','wl','rc','cal','bt','hist','alr','jrn'],Forex:['dash','scan','chx','fxa','fxt','wl','rc','cal','bt','hist','alr','jrn'],Stocks:['dash','scan','skt','wl','rc','cal','bt','hist','alr','jrn'],Indices:['dash','scan','ixt','wl','rc','cal','bt','hist','alr','jrn']},MD={Crypto:'Digital assets · Live exchange data',Forex:'Major · Minor · Exotic pairs',Stocks:'Equities & ETFs',Indices:'Global benchmarks'};
 function openDr(){$('#dr').classList.add('on');$('#dbk').classList.add('on');$('#dr').setAttribute('aria-hidden','false')}
 function closeDr(){$('#dr').classList.remove('on');$('#dbk').classList.remove('on');$('#dr').setAttribute('aria-hidden','true')}
 function navTo(v){const b=document.querySelector('#nav [data-v="'+v+'"]')||document.querySelector('#nav2 [data-v="'+v+'"]');if(b)b.click()}
@@ -2164,4 +2165,74 @@ addEventListener('resize',paint);paint();
 })();
 </script>
 <script>if(window.TM_PRO&&!TM_PRO.live)document.body.classList.add('nolive');</script>
+<script>
+/* ============ Market scan ============ */
+(function(){
+let run=0,busy=false,mk='';
+const q=s=>document.querySelector(s),e=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';'),wait=ms=>new Promise(r=>setTimeout(r,ms));
+const num=v=>v.toLocaleString('en-US',{maximumSignificantDigits:6});
+const slow=()=>st.m!=='Crypto';
+function setup(){
+ if(mk===st.m)return;mk=st.m;run++;busy=false;
+ const days=st.m==='Stocks'||st.m==='Indices';
+ q('#snT').textContent=st.m+' scan';
+ q('#snTf').innerHTML=(days?['1D']:['1H','4H','1D']).map(t=>'<option>'+t+'</option>').join('');
+ q('#snI').textContent=days?'Finds what to buy or sell on daily prices, with a target, a stop and the longest time to hold.':'Checks each '+(slow()?'pair':'coin')+' and lists which to long and which to short.';
+ q('#snGo').textContent='Analyze';q('#snS').textContent='';q('#snR').innerHTML='';
+}
+async function candles(a,tf){
+ if(a.m==='Crypto')return Data.live(a,tf,1);
+ const K=LS.get('fxp',{}),own=a.m==='Forex'?(K.prov&&K[K.prov]?K:null):(K.td?{prov:'td',td:K.td}:null);
+ return Data.fx(a,tf,own||{prov:'td',worker:true});
+}
+function card(r){
+ const stock=st.m==='Stocks'||st.m==='Indices';
+ const word=stock?(r.d>0?'Buy':'Sell'):(r.d>0?'Long':'Short');
+ const hold=stock?(r.d>0?'Hold until the target or stop, or 50 trading days (about 10 weeks) at most.':'Sell now if you own it. Otherwise stay out.'):'';
+ const plan=stock&&r.d<0?'':'<div>Entry '+num(r.en)+' · Stop '+num(r.sl)+' · Target '+num(r.tp)+'</div>';
+ return '<div style="padding:10px 0;border-top:1px solid rgba(128,128,128,.25)"><b class="'+(r.d>0?'up':'dn')+'">'+word+' '+e(r.s)+'</b> <span class="mu">score '+r.score+'/100</span>'+plan+(hold?'<div>'+hold+'</div>':'')+'<div class="mu">'+e(r.why)+'</div></div>';
+}
+function show(res){
+ const stock=st.m==='Stocks'||st.m==='Indices';
+ q('#snR').innerHTML=[1,-1].map(d=>{const l=res.filter(r=>r.d===d).sort((a,b)=>b.score-a.score);
+  return '<h3>'+(stock?(d>0?'Buy':'Sell'):(d>0?'Long':'Short'))+' ('+l.length+')</h3>'+(l.length?l.map(card).join(''):'<p class="mu">None so far.</p>')}).join('');
+}
+async function scan(){
+ if(busy){run++;busy=false;q('#snGo').textContent='Analyze';q('#snS').textContent+=' Stopped.';return}
+ const id=++run,m=st.m,tf=q('#snTf').value,list=ASSETS.filter(a=>a.m===m&&(m!=='Crypto'||a.l)),res=[];
+ if(!list.length){q('#snS').textContent='The coin list has not loaded. Check your connection, then try again.';return}
+ busy=true;q('#snGo').textContent='Stop';show(res);
+ let done=0,ok=0,next=0,fails=0;
+ async function worker(){
+  while(next<list.length&&id===run){
+   const a=list[next++];
+   try{
+    const cs=await candles(a,tf);
+    if(id!==run)return;
+    if(!cs||!cs.live)throw 0;           /* never advise on demo prices */
+    fails=0;
+    const c=cs.slice();
+    while(c.length&&c[c.length-1].t+TF[tf]*6e4>Date.now())c.pop();  /* closed candles only */
+    const stale=c.length&&Date.now()-c[c.length-1].t>(tf==='1D'?6:4)*864e5;
+    if(c.length>=250&&!stale){
+     const x=I.all(c),i=c.length-1,r=analyze(x,c,i);ok++;
+     if(r.sig){const en=c[i].c,rd=1.5*x.atr[i],d=r.sig;
+      res.push({s:a.s,d,en,sl:en-d*rd,tp:en+d*2.5*rd,score:r.score,why:r.v.filter(o=>o.sg===d).sort((p,z)=>Math.abs(z.pts)-Math.abs(p.pts)).slice(0,3).map(o=>o.why).join(' · ')});show(res)}
+    }
+   }catch(x){fails++}
+   done++;
+   if(id!==run)return;
+   q('#snS').textContent='Checked '+done+' of '+list.length+'. '+(done-ok)+' skipped (no live data or too little history).';
+   if(slow()&&!ok&&fails>=3){run++;busy=false;q('#snGo').textContent='Analyze';q('#snS').textContent='No live '+m+' prices. Add your Twelve Data key in Settings, then tap Analyze again.';return}
+   if(slow()&&next<list.length)await wait(8000);  /* free data plans allow about 8 a minute */
+  }
+ }
+ await Promise.all(Array.from({length:slow()?1:5},worker));
+ if(id===run){busy=false;q('#snGo').textContent='Analyze';q('#snS').textContent+=' Done.'}
+}
+q('#snGo').onclick=scan;
+q('#snTf').onchange=()=>{run++;busy=false;q('#snGo').textContent='Analyze';q('#snS').textContent='';q('#snR').innerHTML=''};
+document.addEventListener('click',ev=>{if(ev.target.dataset&&ev.target.dataset.v==='scan')setup()});
+})();
+</script>
 </body></html>
